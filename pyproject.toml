@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aimedica-ann"
+version = "1.0.0"
+description = "Проектирование и обучение нейронных сетей (открытая реализация идей Neural Designer на Python/PyTorch)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aimedica" }]
+keywords = ["neural-network", "pytorch", "machine-learning", "medical-ai", "neural-designer"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.0.0",
+  "numpy>=1.24.0",
+  "pandas>=2.0.0",
+  "scikit-learn>=1.3.0",
+  "scipy>=1.11.0",
+  "defusedxml>=0.7.1",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5.0"]
+onnx = ["onnx>=1.14.0"]
+build = ["pyinstaller>=6.0.0"]
+dev = ["pytest>=7.4.0", "ruff>=0.1.0"]
+
+[project.scripts]
+aimedica-ann = "aimedica_ann.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["aimedica_ann*"]

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Модели и данные
+*.ndproj
+*.pt
+*.pth
+*.onnx
+predictions.csv
+
+# IDE / ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
